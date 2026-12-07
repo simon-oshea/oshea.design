@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Tell Tailwind where to scan for class names */
+@source "../../index.html";
+@source "../../pages";
+@source "../js";
+
+/* Design tokens: customise your colours and fonts here */
+@theme {
+  --color-brand: #4f46e5;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}

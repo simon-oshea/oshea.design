@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Portfolio</title>
+  <link rel="stylesheet" href="dist/css/output.css" />
+</head>
+<body class="min-h-screen flex flex-col bg-white text-slate-800 font-sans antialiased">
+  <header class="border-b border-slate-200">
+    <nav class="mx-auto max-w-5xl flex items-center justify-between p-4">
+      <a href="index.html" class="font-bold text-brand">Portfolio</a>
+      <button data-nav-toggle class="sm:hidden" aria-label="Toggle menu">☰</button>
+      <ul data-nav class="hidden sm:flex gap-6 text-sm">
+        <li><a href="index.html" class="hover:text-brand">Home</a></li>
+        <li><a href="pages/about.html" class="hover:text-brand">About</a></li>
+        <li><a href="pages/projects.html" class="hover:text-brand">Projects</a></li>
+        <li><a href="pages/contact.html" class="hover:text-brand">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1 mx-auto max-w-5xl w-full p-4 py-16">
+    <h1 class="text-4xl font-bold">Hi, welcome to my portfolio</h1>
+    <p class="mt-4 text-lg text-slate-600">A short intro about who you are and what you do.</p>
+  </main>
+
+  <footer class="border-t border-slate-200 p-4 text-center text-sm text-slate-500">
+    &copy; <span data-year></span> Portfolio
+  </footer>
+  <script src="src/js/main.js"></script>
+</body>
+</html>
